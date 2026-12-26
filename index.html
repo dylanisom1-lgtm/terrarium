@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Terrarium Bench</title>
+<meta name="description" content="Design a jar terrarium in 3D, see how it holds up over a year, then build it step by step.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M11 2h10v4H11z' fill='%23b4834f'/><path d='M11 6h10v3l4 4v17H7V13l4-4z' fill='%23dfe9e2'/><path d='M7 21c5-4 12-3 18 0v9H7z' fill='%233e6b34'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.min.js"}}</script>
+</head>
+<body>
+<main id="app">
+  <section id="view" aria-label="3D view of the terrarium">
+    <canvas id="c" tabindex="0" aria-label="Terrarium. Drag to turn it, scroll or pinch to zoom, drag a plant to move it."></canvas>
+    <div id="loading"><p>Growing the plants</p></div>
+    <div id="views" role="group" aria-label="Camera"></div>
+    <div id="sel" hidden></div>
+    <div id="toast" role="status" hidden></div>
+  </section>
+  <section id="panel" aria-label="Controls">
+    <header><h1>Terrarium Bench</h1><div id="tools"></div></header>
+    <nav id="tabs" role="tablist"></nav>
+    <div id="body"></div>
+  </section>
+</main>
+<noscript>This page needs JavaScript and WebGL 2.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
